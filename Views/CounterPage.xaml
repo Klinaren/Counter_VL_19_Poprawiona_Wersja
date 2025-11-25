@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Counter.Views.CounterPage"
+             Title="CounterPage">
+    <VerticalStackLayout>
+        
+        <Label
+            Text="Licznik poniżej"
+            Style="{StaticResource SubHeadline}"
+            SemanticProperties.HeadingLevel="Level1"/>
+
+        <Label
+            Text=""
+            x:Name="CounterLabel"
+            HorizontalOptions="Center"
+            FontSize="50"/>
+
+        <Grid ColumnDefinitions="*,*" ColumnSpacing="4">
+            <Button 
+               
+                x:Name="PlusBtn"
+                Text="+"
+                SemanticProperties.Hint="Zwiększa liczbę o 1 więcej"
+                Clicked="OnPlusClicked"/>
+            <Button 
+                Grid.Column="1"
+                x:Name="MinusBtn"
+                Text="-"
+                SemanticProperties.Hint="Zmniejsza liczbę o 1 mniej"
+                Clicked="OnMinusClicked"/>
+        </Grid>
+    </VerticalStackLayout>
+</ContentPage>
